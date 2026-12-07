@@ -5,30 +5,30 @@ class Kongctl < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/kong/kongctl"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "a1cac9b7c0b67be1411178b190032315edeeec7d0d01ee7ca29a5d192acef33b"
-    sha256 cellar: :any_skip_relocation, sequoia:       "a77f703cc10f224364b8c04c85bd62703c174fce8d33d98b703819bb11537a9c"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "4c5e3cc49bf55921fd89bb56a742c7f0fa956a8c152c9ae23e5920da5685fbc6"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "418bd18e4c579b566012dbfd601a07622b2a558cd05a5cf3cbb41b61dfdca3c0"
+    sha256 cellar: :any_skip_relocation, sequoia:       "571c838230a0bbfc92e92ce61cb5db63aef0f2e82058575d06b68779eb091363"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "f66e828b3a2a4359403e284a45dc1a99f223bf4291f0898a64872d331744d2b9"
   end
 
   on_macos do
     on_arm do
-      url "https://github.com/Kong/kongctl/releases/download/v1.30.0/kongctl_darwin_arm64.zip"
-      sha256 "e36218ab3f63850a558ad3cd0a07e09c5352b5c7d199ed84696f6d9afc1d751c"
+      url "https://github.com/Kong/kongctl/releases/download/v1.31.0/kongctl_darwin_arm64.zip"
+      sha256 "58c6c47797bc5d4bfccc84eaa54b0a7fd7e20102d7a6b493fd9ed4388290a7e4"
     end
     on_intel do
-      url "https://github.com/Kong/kongctl/releases/download/v1.30.0/kongctl_darwin_amd64.zip"
-      sha256 "71cc162c5d8ba5ae5beb4ade0aa3e034de03d4b13ec09531c51c572b6580d2af"
+      url "https://github.com/Kong/kongctl/releases/download/v1.31.0/kongctl_darwin_amd64.zip"
+      sha256 "9768b8756c073a0d72991087d1eb264ec06a80ea29081197c85f47e2d3bd73dc"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Kong/kongctl/releases/download/v1.30.0/kongctl_linux_arm64.zip"
-      sha256 "d6d01f4d60eb3723d3000a0cbd13c8810e1245fe3d758d0b8009f797c91f045c"
+      url "https://github.com/Kong/kongctl/releases/download/v1.31.0/kongctl_linux_arm64.zip"
+      sha256 "c38537e18c5a4b52cb3af8b9d973f0405febeaf85a8ab58c9d61167da9bb5d72"
     end
     on_intel do
-      url "https://github.com/Kong/kongctl/releases/download/v1.30.0/kongctl_linux_amd64.zip"
-      sha256 "ddee60da168dec6c87fa51b9f2b5d0e89fcab26c50fdb9a71d76be9d96ec015d"
+      url "https://github.com/Kong/kongctl/releases/download/v1.31.0/kongctl_linux_amd64.zip"
+      sha256 "a028a217483629c76712fe4e9455f785143809e190f2a810748159325da31267"
     end
   end
 
